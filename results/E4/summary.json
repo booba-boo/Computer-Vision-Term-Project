@@ -1,0 +1,86 @@
+{
+ "settings": {},
+ "rows": [
+  {
+   "iters": 20,
+   "tau": 1.0,
+   "inliers_mean": 27.9,
+   "inliers_var": 91.89666666666666,
+   "inliers_at_3px_mean": 69.43333333333334,
+   "cp_error_mean": 56.02467850473398,
+   "cp_error_std": 89.18179469394158
+  },
+  {
+   "iters": 20,
+   "tau": 3.0,
+   "inliers_mean": 91.43333333333334,
+   "inliers_var": 381.67,
+   "inliers_at_3px_mean": 91.43333333333334,
+   "cp_error_mean": 372.5588887308871,
+   "cp_error_std": 1095.9431747946514
+  },
+  {
+   "iters": 20,
+   "tau": 10.0,
+   "inliers_mean": 143.33333333333334,
+   "inliers_var": 305.9266666666667,
+   "inliers_at_3px_mean": 89.7,
+   "cp_error_mean": 98.28348065636216,
+   "cp_error_std": 276.9359307070218
+  },
+  {
+   "iters": 100,
+   "tau": 1.0,
+   "inliers_mean": 42.56666666666667,
+   "inliers_var": 71.83000000000001,
+   "inliers_at_3px_mean": 89.43333333333334,
+   "cp_error_mean": 8.518956669436829,
+   "cp_error_std": 4.4145317943256
+  },
+  {
+   "iters": 100,
+   "tau": 3.0,
+   "inliers_mean": 104.53333333333333,
+   "inliers_var": 33.7,
+   "inliers_at_3px_mean": 104.53333333333333,
+   "cp_error_mean": 6.984371922004862,
+   "cp_error_std": 3.6615294566364085
+  },
+  {
+   "iters": 100,
+   "tau": 10.0,
+   "inliers_mean": 148.46666666666667,
+   "inliers_var": 0.6133333333333334,
+   "inliers_at_3px_mean": 90.43333333333334,
+   "cp_error_mean": 6.384241409418384,
+   "cp_error_std": 0.2082865131813391
+  },
+  {
+   "iters": 500,
+   "tau": 1.0,
+   "inliers_mean": 49.93333333333333,
+   "inliers_var": 31.380000000000006,
+   "inliers_at_3px_mean": 94.2,
+   "cp_error_mean": 9.152946265759049,
+   "cp_error_std": 3.606667193661971
+  },
+  {
+   "iters": 500,
+   "tau": 3.0,
+   "inliers_mean": 107.43333333333334,
+   "inliers_var": 11.296666666666665,
+   "inliers_at_3px_mean": 107.43333333333334,
+   "cp_error_mean": 7.6624677291509755,
+   "cp_error_std": 3.136955481372759
+  },
+  {
+   "iters": 500,
+   "tau": 10.0,
+   "inliers_mean": 148.66666666666666,
+   "inliers_var": 0.5333333333333333,
+   "inliers_at_3px_mean": 89.73333333333333,
+   "cp_error_mean": 6.466929977480006,
+   "cp_error_std": 0.12395032845879828
+  }
+ ]
+}

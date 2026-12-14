@@ -1,0 +1,51 @@
+{
+ "settings": {
+  "frames": "set1_every5",
+  "A_src": 360,
+  "B_src": 600,
+  "direct_inliers": 64,
+  "accum_err": "distance (px, in frame A) between grid points of frame B mapped by the chained H and by the direct one-hop H(B->A)"
+ },
+ "rows": [
+  {
+   "interval": 5,
+   "frames": 130,
+   "pairs": 129,
+   "inliers_mean": 991.953488372093,
+   "inliers_min": 893,
+   "hops_A_to_B": 48,
+   "accum_err_vs_direct_mean": 10.544995303944662,
+   "accum_err_vs_direct_max": 31.30849341665103
+  },
+  {
+   "interval": 15,
+   "frames": 44,
+   "pairs": 43,
+   "inliers_mean": 892.8139534883721,
+   "inliers_min": 782,
+   "hops_A_to_B": 16,
+   "accum_err_vs_direct_mean": 10.906254661106209,
+   "accum_err_vs_direct_max": 32.917607764140534
+  },
+  {
+   "interval": 30,
+   "frames": 22,
+   "pairs": 21,
+   "inliers_mean": 771.0,
+   "inliers_min": 581,
+   "hops_A_to_B": 8,
+   "accum_err_vs_direct_mean": 11.264512459885678,
+   "accum_err_vs_direct_max": 33.99063620934483
+  },
+  {
+   "interval": 60,
+   "frames": 11,
+   "pairs": 10,
+   "inliers_mean": 536.2,
+   "inliers_min": 326,
+   "hops_A_to_B": 4,
+   "accum_err_vs_direct_mean": 14.437698103608792,
+   "accum_err_vs_direct_max": 41.833684822189625
+  }
+ ]
+}

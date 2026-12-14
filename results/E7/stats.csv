@@ -1,0 +1,5 @@
+interval,frames,pairs,inliers_mean,inliers_min,hops_A_to_B,accum_err_vs_direct_mean,accum_err_vs_direct_max
+5,130,129,991.9535,893,48,10.5450,31.3085
+15,44,43,892.8140,782,16,10.9063,32.9176
+30,22,21,771.0000,581,8,11.2645,33.9906
+60,11,10,536.2000,326,4,14.4377,41.8337

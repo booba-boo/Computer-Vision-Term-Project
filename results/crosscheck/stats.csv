@@ -1,0 +1,4 @@
+pair,inliers_ours,inliers_cv2,corner_diff_px_mean,corner_diff_px_max,cp_error_ours,cp_error_cv2,warp_mean_abs_diff_vs_cv2
+0-1,117,119,10.4599,30.8931,4.2750,4.0667,0.0000
+1-2,136,129,14.4520,43.1401,9.4786,10.0076,0.0000
+2-3,73,70,32.8490,50.2557,3.0931,20.6879,0.0000

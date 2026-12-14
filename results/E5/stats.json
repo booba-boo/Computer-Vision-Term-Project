@@ -1,0 +1,181 @@
+{
+ "settings": {
+  "frames": "set1_frames",
+  "reference": 1,
+  "canvas": {
+   "canvas_w": 6937,
+   "canvas_h": 10001,
+   "uncapped_w": 55404.76892661342,
+   "uncapped_h": 17908.712992590616,
+   "capped": true,
+   "frames_crossing_horizon": []
+  },
+  "hole": "canvas pixel whose pre-image is inside the frame but got no value"
+ },
+ "rows": [
+  {
+   "direction": "forward",
+   "interp": "nearest",
+   "frame": 0,
+   "holes": 1087311,
+   "footprint_px": 1936123,
+   "hole_pct": 56.15919029937664
+  },
+  {
+   "direction": "forward",
+   "interp": "nearest",
+   "frame": 1,
+   "holes": 0,
+   "footprint_px": 921600,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "forward",
+   "interp": "nearest",
+   "frame": 2,
+   "holes": 849881,
+   "footprint_px": 1700751,
+   "hole_pct": 49.97092460918735
+  },
+  {
+   "direction": "forward",
+   "interp": "nearest",
+   "frame": 3,
+   "holes": 8740462,
+   "footprint_px": 9503925,
+   "hole_pct": 91.96686632102
+  },
+  {
+   "direction": "forward",
+   "interp": "nearest",
+   "frame": "all",
+   "holes": 10677654,
+   "footprint_px": 14062399,
+   "hole_pct": 75.93052934993524,
+   "sec": 2.1
+  },
+  {
+   "direction": "forward",
+   "interp": "bilinear",
+   "frame": 0,
+   "holes": 265741,
+   "footprint_px": 1936123,
+   "hole_pct": 13.725419304455347
+  },
+  {
+   "direction": "forward",
+   "interp": "bilinear",
+   "frame": 1,
+   "holes": 0,
+   "footprint_px": 921600,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "forward",
+   "interp": "bilinear",
+   "frame": 2,
+   "holes": 127319,
+   "footprint_px": 1700751,
+   "hole_pct": 7.486045870324345
+  },
+  {
+   "direction": "forward",
+   "interp": "bilinear",
+   "frame": 3,
+   "holes": 7393791,
+   "footprint_px": 9503925,
+   "hole_pct": 77.79723640495901
+  },
+  {
+   "direction": "forward",
+   "interp": "bilinear",
+   "frame": "all",
+   "holes": 7786851,
+   "footprint_px": 14062399,
+   "hole_pct": 55.37356037188249,
+   "sec": 2.7
+  },
+  {
+   "direction": "inverse",
+   "interp": "nearest",
+   "frame": 0,
+   "holes": 0,
+   "footprint_px": 1936123,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "nearest",
+   "frame": 1,
+   "holes": 0,
+   "footprint_px": 921600,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "nearest",
+   "frame": 2,
+   "holes": 0,
+   "footprint_px": 1700751,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "nearest",
+   "frame": 3,
+   "holes": 0,
+   "footprint_px": 9503925,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "nearest",
+   "frame": "all",
+   "holes": 0,
+   "footprint_px": 14062399,
+   "hole_pct": 0.0,
+   "sec": 1.8
+  },
+  {
+   "direction": "inverse",
+   "interp": "bilinear",
+   "frame": 0,
+   "holes": 0,
+   "footprint_px": 1936123,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "bilinear",
+   "frame": 1,
+   "holes": 0,
+   "footprint_px": 921600,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "bilinear",
+   "frame": 2,
+   "holes": 0,
+   "footprint_px": 1700751,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "bilinear",
+   "frame": 3,
+   "holes": 0,
+   "footprint_px": 9503925,
+   "hole_pct": 0.0
+  },
+  {
+   "direction": "inverse",
+   "interp": "bilinear",
+   "frame": "all",
+   "holes": 0,
+   "footprint_px": 14062399,
+   "hole_pct": 0.0,
+   "sec": 3.6
+  }
+ ]
+}

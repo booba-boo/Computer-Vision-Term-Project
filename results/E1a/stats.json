@@ -1,0 +1,150 @@
+{
+ "settings": {
+  "frames": "set1_frames",
+  "test_frame": "set1_frames/frame_001.jpg",
+  "ratio": 0.75,
+  "tau": 3.0,
+  "sift": {
+   "n_octaves": 4,
+   "scales_per_octave": 3,
+   "sigma0": 1.6,
+   "assumed_blur": 0.5,
+   "contrast_threshold": 0.01,
+   "max_points": 8000,
+   "upsample": false,
+   "subpixel": false,
+   "edge_reject": false,
+   "scale_window": false,
+   "orient_gauss": false,
+   "orient_interp": false,
+   "multi_orient": false,
+   "desc_gauss": false,
+   "trilinear": false,
+   "clip": false,
+   "rootsift": false,
+   "edge_r": 10.0
+  }
+ },
+ "rows": [
+  {
+   "detector": "harris",
+   "test": "adjacent 0-1",
+   "kp_a": 857,
+   "kp_b": 867,
+   "matches": 123,
+   "correct": 79,
+   "precision": 0.6422764227642277,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "harris",
+   "test": "adjacent 1-2",
+   "kp_a": 867,
+   "kp_b": 856,
+   "matches": 136,
+   "correct": 99,
+   "precision": 0.7279411764705882,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "harris",
+   "test": "adjacent 2-3",
+   "kp_a": 856,
+   "kp_b": 1205,
+   "matches": 106,
+   "correct": 61,
+   "precision": 0.5754716981132075,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "harris",
+   "test": "downscaled 1.5x",
+   "kp_a": 867,
+   "kp_b": 423,
+   "matches": 58,
+   "correct": 28,
+   "precision": 0.4827586206896552,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  },
+  {
+   "detector": "harris",
+   "test": "downscaled 2.0x",
+   "kp_a": 867,
+   "kp_b": 257,
+   "matches": 34,
+   "correct": 4,
+   "precision": 0.11764705882352941,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  },
+  {
+   "detector": "harris",
+   "test": "downscaled 3.0x",
+   "kp_a": 867,
+   "kp_b": 141,
+   "matches": 21,
+   "correct": 1,
+   "precision": 0.047619047619047616,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  },
+  {
+   "detector": "sift",
+   "test": "adjacent 0-1",
+   "kp_a": 1877,
+   "kp_b": 1854,
+   "matches": 225,
+   "correct": 117,
+   "precision": 0.52,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "sift",
+   "test": "adjacent 1-2",
+   "kp_a": 1854,
+   "kp_b": 1985,
+   "matches": 219,
+   "correct": 136,
+   "precision": 0.6210045662100456,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "sift",
+   "test": "adjacent 2-3",
+   "kp_a": 1985,
+   "kp_b": 1892,
+   "matches": 181,
+   "correct": 73,
+   "precision": 0.40331491712707185,
+   "correct_def": "RANSAC inlier, tau=3.0px"
+  },
+  {
+   "detector": "sift",
+   "test": "downscaled 1.5x",
+   "kp_a": 1854,
+   "kp_b": 815,
+   "matches": 113,
+   "correct": 51,
+   "precision": 0.45132743362831856,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  },
+  {
+   "detector": "sift",
+   "test": "downscaled 2.0x",
+   "kp_a": 1854,
+   "kp_b": 488,
+   "matches": 408,
+   "correct": 339,
+   "precision": 0.8308823529411765,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  },
+  {
+   "detector": "sift",
+   "test": "downscaled 3.0x",
+   "kp_a": 1854,
+   "kp_b": 221,
+   "matches": 115,
+   "correct": 25,
+   "precision": 0.21739130434782608,
+   "correct_def": "test_pairs.correct_matches, tol=2px"
+  }
+ ]
+}

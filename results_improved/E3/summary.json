@@ -1,0 +1,41 @@
+{
+ "settings": {},
+ "rows": [
+  {
+   "model": "4pt",
+   "normalize": false,
+   "cp_error_mean": 9.167248509259233,
+   "cp_error_std": 3.646507463626358,
+   "inliers_mean": 1070.5,
+   "inlier_rmse_mean": 1.6947694009187222,
+   "cond_AtA_inliers": 1.1090478072421978e+17
+  },
+  {
+   "model": "refit",
+   "normalize": false,
+   "cp_error_mean": 9.588375211167621,
+   "cp_error_std": 3.719766706802492,
+   "inliers_mean": 1087.5,
+   "inlier_rmse_mean": 1.4385767888370269,
+   "cond_AtA_inliers": 1.1090478072421978e+17
+  },
+  {
+   "model": "4pt",
+   "normalize": true,
+   "cp_error_mean": 9.169698624792598,
+   "cp_error_std": 3.6404610303305835,
+   "inliers_mean": 1071.1666666666667,
+   "inlier_rmse_mean": 1.705744333892319,
+   "cond_AtA_inliers": 227219.35147726547
+  },
+  {
+   "model": "refit",
+   "normalize": true,
+   "cp_error_mean": 9.6910392434155,
+   "cp_error_std": 3.868213198517428,
+   "inliers_mean": 1083.7333333333333,
+   "inlier_rmse_mean": 1.4235381528934081,
+   "cond_AtA_inliers": 227219.35147726547
+  }
+ ]
+}

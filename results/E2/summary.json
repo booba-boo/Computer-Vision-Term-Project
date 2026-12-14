@@ -1,0 +1,33 @@
+{
+ "settings": {},
+ "rows": [
+  {
+   "ratio": "off",
+   "matches": 1905.3333333333333,
+   "inliers": 131.0,
+   "inlier_ratio": 0.06873113346959438,
+   "iters_needed_p99": 1997573.5725320324
+  },
+  {
+   "ratio": 0.6,
+   "matches": 96.66666666666667,
+   "inliers": 66.33333333333333,
+   "inlier_ratio": 0.6746946384415079,
+   "iters_needed_p99": 26.812587533713657
+  },
+  {
+   "ratio": 0.75,
+   "matches": 208.33333333333334,
+   "inliers": 109.0,
+   "inlier_ratio": 0.5166147817385235,
+   "iters_needed_p99": 83.92274865479067
+  },
+  {
+   "ratio": 0.9,
+   "matches": 651.0,
+   "inliers": 157.0,
+   "inlier_ratio": 0.24120388591155817,
+   "iters_needed_p99": 1842.6925949966408
+  }
+ ]
+}

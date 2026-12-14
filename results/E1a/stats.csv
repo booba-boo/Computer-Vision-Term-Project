@@ -1,0 +1,13 @@
+detector,test,kp_a,kp_b,matches,correct,precision,correct_def
+harris,adjacent 0-1,857,867,123,79,0.6423,"RANSAC inlier, tau=3.0px"
+harris,adjacent 1-2,867,856,136,99,0.7279,"RANSAC inlier, tau=3.0px"
+harris,adjacent 2-3,856,1205,106,61,0.5755,"RANSAC inlier, tau=3.0px"
+harris,downscaled 1.5x,867,423,58,28,0.4828,"test_pairs.correct_matches, tol=2px"
+harris,downscaled 2.0x,867,257,34,4,0.1176,"test_pairs.correct_matches, tol=2px"
+harris,downscaled 3.0x,867,141,21,1,0.0476,"test_pairs.correct_matches, tol=2px"
+sift,adjacent 0-1,1877,1854,225,117,0.5200,"RANSAC inlier, tau=3.0px"
+sift,adjacent 1-2,1854,1985,219,136,0.6210,"RANSAC inlier, tau=3.0px"
+sift,adjacent 2-3,1985,1892,181,73,0.4033,"RANSAC inlier, tau=3.0px"
+sift,downscaled 1.5x,1854,815,113,51,0.4513,"test_pairs.correct_matches, tol=2px"
+sift,downscaled 2.0x,1854,488,408,339,0.8309,"test_pairs.correct_matches, tol=2px"
+sift,downscaled 3.0x,1854,221,115,25,0.2174,"test_pairs.correct_matches, tol=2px"

@@ -1,0 +1,130 @@
+{
+ "settings": {
+  "frames": "set1_frames",
+  "ransac_iters": 2000,
+  "tau": 3.0,
+  "iters_needed": "log(1-0.99)/log(1-w^4), w = inlier ratio"
+ },
+ "rows": [
+  {
+   "ratio": "off",
+   "pair": "0-1",
+   "matches": 1877,
+   "inliers": 56,
+   "inlier_ratio": 0.02983484283431007,
+   "iters_needed_p99": 5812333.091735354,
+   "iter_best_found": 985,
+   "iter_reach_90pct": 985
+  },
+  {
+   "ratio": "off",
+   "pair": "1-2",
+   "matches": 1854,
+   "inliers": 185,
+   "inlier_ratio": 0.09978425026968717,
+   "iters_needed_p99": 46448.977823872825,
+   "iter_best_found": 586,
+   "iter_reach_90pct": 586
+  },
+  {
+   "ratio": "off",
+   "pair": "2-3",
+   "matches": 1985,
+   "inliers": 152,
+   "inlier_ratio": 0.0765743073047859,
+   "iters_needed_p99": 133938.64803687026,
+   "iter_best_found": 137,
+   "iter_reach_90pct": 137
+  },
+  {
+   "ratio": 0.6,
+   "pair": "0-1",
+   "matches": 102,
+   "inliers": 77,
+   "inlier_ratio": 0.7549019607843137,
+   "iters_needed_p99": 11.727338076492702,
+   "iter_best_found": 1037,
+   "iter_reach_90pct": 247
+  },
+  {
+   "ratio": 0.6,
+   "pair": "1-2",
+   "matches": 107,
+   "inliers": 79,
+   "inlier_ratio": 0.7383177570093458,
+   "iters_needed_p99": 13.060260502182771,
+   "iter_best_found": 460,
+   "iter_reach_90pct": 67
+  },
+  {
+   "ratio": 0.6,
+   "pair": "2-3",
+   "matches": 81,
+   "inliers": 43,
+   "inlier_ratio": 0.5308641975308642,
+   "iters_needed_p99": 55.65016402246551,
+   "iter_best_found": 1699,
+   "iter_reach_90pct": 389
+  },
+  {
+   "ratio": 0.75,
+   "pair": "0-1",
+   "matches": 225,
+   "inliers": 117,
+   "inlier_ratio": 0.52,
+   "iters_needed_p99": 60.65258003838965,
+   "iter_best_found": 247,
+   "iter_reach_90pct": 155
+  },
+  {
+   "ratio": 0.75,
+   "pair": "1-2",
+   "matches": 219,
+   "inliers": 136,
+   "inlier_ratio": 0.6210045662100456,
+   "iters_needed_p99": 28.600322474886152,
+   "iter_best_found": 856,
+   "iter_reach_90pct": 68
+  },
+  {
+   "ratio": 0.75,
+   "pair": "2-3",
+   "matches": 181,
+   "inliers": 74,
+   "inlier_ratio": 0.4088397790055249,
+   "iters_needed_p99": 162.51534345109621,
+   "iter_best_found": 1285,
+   "iter_reach_90pct": 459
+  },
+  {
+   "ratio": 0.9,
+   "pair": "0-1",
+   "matches": 666,
+   "inliers": 163,
+   "inlier_ratio": 0.24474474474474475,
+   "iters_needed_p99": 1281.185131465643,
+   "iter_best_found": 1468,
+   "iter_reach_90pct": 1468
+  },
+  {
+   "ratio": 0.9,
+   "pair": "1-2",
+   "matches": 642,
+   "inliers": 186,
+   "inlier_ratio": 0.2897196261682243,
+   "iters_needed_p99": 651.3277759444367,
+   "iter_best_found": 807,
+   "iter_reach_90pct": 807
+  },
+  {
+   "ratio": 0.9,
+   "pair": "2-3",
+   "matches": 645,
+   "inliers": 122,
+   "inlier_ratio": 0.18914728682170542,
+   "iters_needed_p99": 3595.5648775798422,
+   "iter_best_found": 985,
+   "iter_reach_90pct": 985
+  }
+ ]
+}

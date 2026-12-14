@@ -1,0 +1,11 @@
+set,n_frames,reference,ref_index,ref_src_frame,end_frame,frame_index,area_stretch,behind_horizon,canvas_w,canvas_h,uncapped_w,uncapped_h,capped
+default,4,first,0,3,first,0,0.9978,False,5641,10001,156866.9794,73376.5382,True
+default,4,first,0,3,last,3,inf,True,5641,10001,156866.9794,73376.5382,True
+default,4,1,1,256,first,0,2.1008,False,6937,10001,55404.7689,17908.7130,True
+default,4,1,1,256,last,3,292.7576,False,6937,10001,55404.7689,17908.7130,True
+default,4,2,2,408,first,0,inf,True,6759,10001,3193434.1088,739117.8071,True
+default,4,2,2,408,last,3,1.7578,False,6759,10001,3193434.1088,739117.8071,True
+default,4,last,3,646,first,0,inf,True,5640,10001,132094.3480,57469.3804,True
+default,4,last,3,646,last,3,0.9978,False,5640,10001,132094.3480,57469.3804,True
+every15,44,middle,21,315,first,0,3.5430,False,7315,2572,7314.1156,2571.8820,False
+every15,44,middle,21,315,last,43,6.6597,False,7315,2572,7314.1156,2571.8820,False
